@@ -46,6 +46,60 @@
   var vid = readOrCreate(localStorage, "ir_vid", "v");
   var lastTick = Date.now();
   var sentEnd = false;
+  var sequence = 0;
+  var maxScrollDepth = 0;
+  var isSessionEntry = true;
+  var landingPage = location.pathname;
+  var sessionPages = [];
+
+  try {
+    isSessionEntry = sessionStorage.getItem("ir_session_started") !== "1";
+    sessionStorage.setItem("ir_session_started", "1");
+    landingPage = sessionStorage.getItem("ir_landing_page") || location.pathname;
+    sessionStorage.setItem("ir_landing_page", landingPage);
+    sessionPages = JSON.parse(sessionStorage.getItem("ir_session_pages") || "[]");
+    if (!Array.isArray(sessionPages)) sessionPages = [];
+    if (sessionPages[sessionPages.length - 1] !== location.pathname) {
+      sessionPages.push(location.pathname);
+      sessionPages = sessionPages.slice(-24);
+      sessionStorage.setItem("ir_session_pages", JSON.stringify(sessionPages));
+    }
+  } catch (err) {
+    sessionPages = [location.pathname];
+  }
+
+  var params = new URLSearchParams(location.search);
+  var utmSource = (params.get("utm_source") || "").slice(0, 80);
+  var utmMedium = (params.get("utm_medium") || "").slice(0, 80);
+  var utmCampaign = (params.get("utm_campaign") || "").slice(0, 120);
+
+  function entrySource() {
+    if (utmSource) return "utm:" + utmSource;
+    if (!document.referrer) return "direct";
+    try {
+      var host = new URL(document.referrer).hostname.replace(/^www\./, "");
+      if (/^(google\.|bing\.|duckduckgo\.|search\.yahoo\.)/.test(host)) return "organic:" + host;
+      if (host === location.hostname.replace(/^www\./, "")) return "internal";
+      return "referral:" + host;
+    } catch (err) {
+      return "referral";
+    }
+  }
+
+  function updateScrollDepth() {
+    var doc = document.documentElement;
+    var body = document.body;
+    var height = Math.max(doc.scrollHeight, body ? body.scrollHeight : 0);
+    var range = Math.max(0, height - window.innerHeight);
+    var depth = range === 0 ? 100 : Math.round((window.scrollY / range) * 100);
+    maxScrollDepth = Math.max(maxScrollDepth, Math.max(0, Math.min(100, depth)));
+  }
+
+  function deviceType() {
+    if (window.innerWidth < 768) return "mobile";
+    if (window.innerWidth < 1200) return "tablet";
+    return "desktop";
+  }
 
   function viewport() {
     return [window.innerWidth || 0, window.innerHeight || 0].join("x");
@@ -56,6 +110,7 @@
   }
 
   function base(data) {
+    updateScrollDepth();
     data.site = SITE;
     data.sid = sid;
     data.vid = vid;
@@ -67,6 +122,17 @@
     data.lang = navigator.language || "";
     data.viewport = viewport();
     data.screen = screenSize();
+    data.event_id = makeId("e");
+    data.sequence_no = ++sequence;
+    data.landing_page = landingPage;
+    data.scroll_depth = maxScrollDepth;
+    data.device = deviceType();
+    data.utm_source = utmSource;
+    data.utm_medium = utmMedium;
+    data.utm_campaign = utmCampaign;
+    data.entry_source = entrySource();
+    data.is_session_entry = data.type === "pageview" && isSessionEntry ? 1 : 0;
+    data.session_pages = sessionPages.slice(-24);
     try {
       data.tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
     } catch (err) {}
@@ -102,6 +168,8 @@
 
   send({ type: "pageview" });
 
+  window.addEventListener("scroll", updateScrollDepth, { passive: true });
+
   window.addEventListener(
     "pagehide",
     function () {
@@ -130,7 +198,11 @@
     function (event) {
       var el = event.target.closest && event.target.closest("[data-track]");
       if (!el) return;
-      send({ type: "click", element: el.getAttribute("data-track") || el.id || el.href || "click" });
+      send({
+        type: "click",
+        element: el.getAttribute("data-track") || el.id || el.href || "click",
+        href: el.href || ""
+      });
     },
     { capture: true, passive: true }
   );

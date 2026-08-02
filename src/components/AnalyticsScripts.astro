@@ -2,7 +2,7 @@
 import { siteData } from "@/content/siteData";
 
 const analyticsSite = siteData.domain;
-const analyticsEndpoint = "https://instytutregresji.pl/backend/analytics.php";
+const analyticsEndpoint = "/backend/analytics.php";
 const analyticsConfig = JSON.stringify({
   site: analyticsSite,
   endpoint: analyticsEndpoint,
@@ -11,4 +11,4 @@ const analyticsConfig = JSON.stringify({
 ---
 
 <script is:inline set:html={`window.IRHubConfig = ${analyticsConfig};`}></script>
-<script defer src="/assets/ir-hub-track.js?v=2"></script>
+<script defer src="/assets/ir-hub-track.js?v=3"></script>

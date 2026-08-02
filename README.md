@@ -36,17 +36,18 @@ npm run preview
 
 Strona używa centralnej analityki Instytutu Regresji:
 
-- odsłony, kliknięcia, hover, heartbeat i czas sesji zbiera lokalny skrypt `/assets/ir-hub-track.js`, a następnie wysyła je do `https://instytutregresji.pl/backend/analytics.php`,
+- odsłony, kliknięcia, głębokość przewinięcia, źródło wejścia, ścieżkę i czas sesji zbiera lekki skrypt `/assets/ir-hub-track.js`,
+- skrypt wysyła zdarzenia do własnego `/backend/analytics.php`; lokalny endpoint oczyszcza dane, dodaje przybliżoną lokalizację, podpisuje payload HMAC i dopiero wtedy przekazuje go do huba Instytutu,
 - formularz kontaktowy wysyła kopię zgłoszenia do lokalnego endpointu `backend/lead.php`,
-- lokalny endpoint podpisuje payload HMAC i przekazuje go do huba, gdzie dane formularza są szyfrowane po stronie serwera.
+- dane formularza są podpisywane HMAC i szyfrowane po stronie huba. Pełny adres IP nie jest umieszczany w przesyłanym payloadzie ani zapisywany w raportach.
 
-Sekretu nie wolno commitować do repozytorium. Na serwerze skopiuj:
+Sekretu nie wolno commitować do repozytorium ani umieszczać w `public_html`. Na serwerze utwórz trwały plik poza katalogiem wdrożenia:
 
 ```text
-public/backend/lead-config.example.php -> public_html/backend/lead-config.php
+~/.private-analytics/regresjapoprzednichwcielen.php
 ```
 
-Następnie ustaw w `lead-config.php` długi losowy sekret `ingest_key` i wpisz tę samą wartość w konfiguracji huba na `instytutregresji.pl`:
+Jako wzoru użyj `public/backend/lead-config.example.php`. Ustaw długi losowy sekret `ingest_key` i wpisz tę samą wartość w konfiguracji huba na `instytutregresji.pl`:
 
 ```php
 'analytics' => [
@@ -56,10 +57,7 @@ Następnie ustaw w `lead-config.php` długi losowy sekret `ingest_key` i wpisz t
 ],
 ```
 
-Jeśli ruch z komputera właściciela nie ma trafiać do statystyk, dodaj jego publiczne IP do:
-
-- `analytics.excluded_ips` na `instytutregresji.pl`,
-- `excluded_ips` w `backend/lead-config.php` na tej domenie.
+Jeśli ruch z komputera właściciela nie ma trafiać do statystyk ani formularzy, dodaj jego publiczne IP do `excluded_ips` w prywatnym pliku konfiguracyjnym tej domeny. Wykluczenie ustawione bezpośrednio na `instytutregresji.pl` dotyczy ruchu obsługiwanego przez tę domenę, nie przez lokalny proxy satelity.
 
 Można też wejść z tego komputera na:
 
@@ -67,7 +65,7 @@ Można też wejść z tego komputera na:
 https://instytutregresji.pl/backend/analytics.php?action=exclude-self
 ```
 
-Endpoint huba zapisze hash IP do listy wykluczeń. Pełny adres IP nie jest zapisywany w raportach analitycznych.
+Endpoint huba zapisze hash IP do listy wykluczeń dla ruchu Instytutu. Pełny adres IP nie jest zapisywany w raportach analitycznych.
 
 ## Google Search Console i indeksacja
 
