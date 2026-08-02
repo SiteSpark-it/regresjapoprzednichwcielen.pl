@@ -1,0 +1,56 @@
+---
+import { siteData } from "@/content/siteData";
+
+interface Props {
+  id?: string;
+  title?: string;
+}
+
+const {
+  id = "informacje-o-sesji",
+  title = "Najważniejsze informacje przed kontaktem"
+} = Astro.props;
+---
+
+<section class="border-y border-gold-fill/24 bg-lemon/28 py-10 md:py-12" aria-labelledby={id}>
+  <div class="container-page">
+    <div class="grid gap-8 xl:grid-cols-[minmax(0,0.72fr)_minmax(0,1.28fr)] xl:items-center">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gold">konkrety organizacyjne</p>
+        <h2 id={id} class="mt-3 font-serif text-3xl leading-tight sm:text-4xl">{title}</h2>
+        <p class="mt-4 max-w-xl text-sm leading-7 text-graphite/76">
+          Możesz najpierw odbyć krótką rozmowę i dopiero wtedy zdecydować. Zakres, pełna cena i termin są potwierdzane przed rezerwacją.
+        </p>
+      </div>
+
+      <div>
+        <dl class="grid gap-px overflow-hidden border border-gold-fill/24 bg-gold-fill/24 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="bg-warm-white p-5">
+            <dt class="text-xs font-semibold uppercase tracking-[0.16em] text-gold">Rozmowa wstępna</dt>
+            <dd class="mt-3 font-serif text-2xl text-ink">{siteData.offer.consultationDuration}</dd>
+            <dd class="mt-1 text-sm text-graphite/72">{siteData.offer.consultationPrice}</dd>
+          </div>
+          <div class="bg-warm-white p-5">
+            <dt class="text-xs font-semibold uppercase tracking-[0.16em] text-gold">Sesja Past-Life</dt>
+            <dd class="mt-3 font-serif text-2xl text-ink">{siteData.offer.pastLifeDuration}</dd>
+            <dd class="mt-1 text-sm text-graphite/72">pełny blok z omówieniem</dd>
+          </div>
+          <div class="bg-warm-white p-5">
+            <dt class="text-xs font-semibold uppercase tracking-[0.16em] text-gold">Cena</dt>
+            <dd class="mt-3 font-serif text-2xl text-ink">od {siteData.offer.pastLifePriceFrom} zł</dd>
+            <dd class="mt-1 text-sm text-graphite/72">potwierdzana przed terminem</dd>
+          </div>
+          <div class="bg-warm-white p-5">
+            <dt class="text-xs font-semibold uppercase tracking-[0.16em] text-gold">Forma</dt>
+            <dd class="mt-3 font-serif text-2xl text-ink">Online</dd>
+            <dd class="mt-1 text-sm text-graphite/72">lub stacjonarnie w Rzeszowie</dd>
+          </div>
+        </dl>
+        <div class="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <a class="btn-primary" href="/kontakt/" data-track="session-facts-consultation">Umów bezpłatną rozmowę</a>
+          <a class="btn-plain" href={siteData.offer.priceListUrl} rel="noopener" data-track="session-facts-price-list">Sprawdź aktualny cennik Instytutu</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -3,6 +3,7 @@ import Breadcrumbs from "@/components/Breadcrumbs.astro";
 import CTASection from "@/components/CTASection.astro";
 import DisclaimerBox from "@/components/DisclaimerBox.astro";
 import FAQ from "@/components/FAQ.astro";
+import SessionFacts from "@/components/SessionFacts.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { articleSchema, createFaqSchema, serviceSchema } from "@/content/schema";
 import { pageFaqs } from "@/content/pageFaqs";
@@ -10,7 +11,7 @@ import { siteData } from "@/content/siteData";
 
 const title = "Regresja do poprzedniego życia — przebieg sesji PLR";
 const description =
-  "Jak wygląda regresja do poprzedniego życia: przygotowanie, relaks, obrazy, emocje i integracja po sesji PLR online lub stacjonarnie.";
+  "Jak wygląda regresja do poprzedniego życia: przebieg sesji PLR, przygotowanie, czas 2–2,5 godziny, cena od 888 zł, spotkania online i w Rzeszowie.";
 const breadcrumbs = [{ label: "Regresja do poprzedniego życia" }];
 const phases = [
   ["Intencja", "Rozmawiamy o temacie, z którym przychodzisz: relacji, śnie, emocji, powtarzającym się wzorcu albo pytaniu o kierunek."],
@@ -32,6 +33,8 @@ const pageFaq = pageFaqs.session;
         </p>
       </div>
     </section>
+
+    <SessionFacts id="warunki-sesji-plr" title="Czas, cena i forma sesji PLR" />
 
     <section class="bg-warm-white py-14 md:py-20">
       <div class="container-page grid gap-12 lg:grid-cols-[0.75fr_1.25fr]">
@@ -98,9 +101,10 @@ const pageFaq = pageFaqs.session;
             <p class="mt-5 text-sm leading-7 text-graphite/76">
               Kontakt w sprawie sesji jest dostępny na tej stronie. Sesje mogą odbywać się online; forma stacjonarna zależy od dostępnych terminów i ustaleń organizacyjnych.
             </p>
-            <a class="btn-primary mt-6" href={siteData.links.booking} rel="noopener noreferrer" data-track="session-instytut-link">
-              Przejdź do Instytutu Regresji
+            <a class="btn-primary mt-6" href="/kontakt/" data-track="session-own-contact-link">
+              Zapytaj o sesję na tej stronie
             </a>
+            <a class="btn-plain mt-4" href={siteData.offer.priceListUrl} rel="noopener" data-track="session-instytut-price-list">Zobacz pełny cennik Instytutu</a>
           </div>
         </div>
       </div>

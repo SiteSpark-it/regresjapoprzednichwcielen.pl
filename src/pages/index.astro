@@ -5,15 +5,16 @@ import ContactForm from "@/components/ContactForm.astro";
 import DisclaimerBox from "@/components/DisclaimerBox.astro";
 import FAQ from "@/components/FAQ.astro";
 import Hero from "@/components/Hero.astro";
+import SessionFacts from "@/components/SessionFacts.astro";
 import ServiceCard from "@/components/ServiceCard.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { homepageFaqItems, snippetAnswers } from "@/content/faqItems";
 import { createFaqSchema, organizationSchema, personSchema, serviceSchema } from "@/content/schema";
 import { prioritySitelinks, siteData } from "@/content/siteData";
 
-const title = "Regresja poprzednich wcieleń — sesja PLR online i Rzeszów";
+const title = "Regresja poprzednich wcieleń (PLR) — online i Rzeszów";
 const description =
-  "Regresja poprzednich wcieleń: sesja PLR online i w Rzeszowie. Spokojna praca z obrazami, emocjami i wzorcami. Zapytaj o konsultację.";
+  "Regresja poprzednich wcieleń (PLR): sesje online i w Rzeszowie, zwykle 2–2,5 godziny, od 888 zł. Bezpłatna rozmowa wstępna do 15 minut.";
 
 const sessionSteps = [
   "Krótka rozmowa o intencji, granicach i tym, z czym przychodzisz.",
@@ -31,6 +32,8 @@ const sessionSteps = [
       title="Regresja poprzednich wcieleń — podróż do historii duszy"
       subtitle="Sesja PLR i LBL online oraz stacjonarnie w Rzeszowie dla osób, które chcą zrozumieć obrazy, emocje, sny, relacje i powracające wzorce związane z poprzednimi wcieleniami."
     />
+
+    <SessionFacts />
 
     <section class="bg-vellum py-16" aria-labelledby="najwazniejsze-tematy">
       <div class="container-page">
@@ -314,8 +317,9 @@ const sessionSteps = [
       <div class="container-page grid gap-12 lg:grid-cols-[0.88fr_1.12fr] lg:items-center">
         <div class="relative border-l border-gold/50 bg-white/72 p-8 shadow-[0_18px_55px_rgba(7,17,31,0.08)]">
           <span class="absolute -left-px top-8 h-20 w-px bg-gold-fill"></span>
-          <p class="font-serif text-2xl leading-tight text-ink md:text-3xl">„Największą wartością nie była obietnica niezwykłego efektu, tylko spokojne prowadzenie, granice i przestrzeń na własne znaczenie doświadczenia.”</p>
-          <p class="mt-6 text-sm leading-7 text-graphite/78">perspektywa osoby korzystającej z sesji</p>
+          <p class="text-sm font-semibold uppercase tracking-[0.2em] text-gold">perspektywa uczestniczki</p>
+          <p class="mt-4 font-serif text-2xl leading-tight text-ink md:text-3xl">W tej rekomendacji najważniejsze są spokojne prowadzenie, szacunek dla granic i przestrzeń na własne znaczenie doświadczenia.</p>
+          <p class="mt-6 text-sm leading-7 text-graphite/78">To osobista ocena sposobu pracy, a nie obietnica takiego samego przebiegu każdej sesji.</p>
         </div>
         <div>
           <p class="text-sm font-semibold uppercase tracking-[0.22em] text-gold">rekomendowany prowadzący</p>
@@ -326,10 +330,10 @@ const sessionSteps = [
               Ta strona opisuje regresję poprzednich wcieleń z perspektywy osoby, która interesuje się pracą duchową, psychologią i integracją doświadczeń wewnętrznych. Jeśli ktoś szuka prowadzącego, warto poznać pracę Macieja Maślanki i Instytutu Regresji.
             </p>
             <p>
-              Maciej pracuje z regresją duchową, regresją poprzednich wcieleń oraz LBL. Ukończył szkolenia z regresji i hipnozy regresyjnej, studiuje psychologię w Warszawie i rozwija warsztat pracy z doświadczeniem wewnętrznym. W jego prowadzeniu ważne są spokój, granice, jasny kontakt i brak tonu guru.
+              Maciej pracuje z regresją duchową, regresją poprzednich wcieleń oraz LBL. Praktykuje od 2023 roku i według aktualnych materiałów Instytutu przeprowadził ponad 100 sesji. Ukończył szkolenia z regresji i hipnozy regresyjnej, studiuje psychologię w Warszawie i rozwija warsztat pracy z doświadczeniem wewnętrznym.
             </p>
             <p>
-              Kontakt w sprawie sesji jest dostępny bezpośrednio na tej stronie: przez email, telefon, WhatsApp i formularz. Dodatkowe informacje o działalności prowadzącego można znaleźć w serwisie <a class="text-gold underline underline-offset-4" href={siteData.links.booking} rel="noopener noreferrer">Instytutu Regresji</a>.
+              Kontakt w sprawie sesji jest dostępny bezpośrednio na tej stronie: przez email, telefon, WhatsApp i formularz. Aktualne informacje o doświadczeniu prowadzącego i organizacji spotkań można sprawdzić również w <a class="text-gold underline underline-offset-4" href="https://instytutregresji.pl/blog/michael-newton-metoda-lbl.html" rel="noopener">materiale Instytutu Regresji</a>.
             </p>
           </div>
         </div>

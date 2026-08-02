@@ -4,6 +4,7 @@ import CTASection from "@/components/CTASection.astro";
 import ContactForm from "@/components/ContactForm.astro";
 import DisclaimerBox from "@/components/DisclaimerBox.astro";
 import FAQ from "@/components/FAQ.astro";
+import SessionFacts from "@/components/SessionFacts.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { createFaqSchema, serviceSchema, webPageSchema } from "@/content/schema";
 import { pageFaqs } from "@/content/pageFaqs";
@@ -51,6 +52,8 @@ const pageFaq = pageFaqs.contact;
         </div>
       </div>
     </section>
+
+    <SessionFacts id="warunki-kontaktu" title="Zanim wyślesz wiadomość" />
 
     <section class="bg-vellum py-14 md:py-20">
       <div class="container-page grid gap-12 lg:grid-cols-[1fr_0.9fr]">

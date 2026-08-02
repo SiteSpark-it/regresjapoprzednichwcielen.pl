@@ -20,6 +20,14 @@ export const siteData = {
     email: "info@instytutregresji.pl",
     emailHref: "mailto:info@instytutregresji.pl"
   },
+  offer: {
+    consultationDuration: "do 15 min",
+    consultationPrice: "bezpłatnie",
+    pastLifeDuration: "zwykle 2–2,5 godz.",
+    pastLifePriceFrom: 888,
+    location: "online lub w Rzeszowie",
+    priceListUrl: "https://instytutregresji.pl/cennik.html"
+  },
   links: {
     home: "/",
     booking: "https://instytutregresji.pl",

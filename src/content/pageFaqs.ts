@@ -22,7 +22,7 @@ export const pageFaqs: Record<string, FaqItem[]> = {
     {
       question: "Ile trwa sesja regresji do poprzedniego życia?",
       answer:
-        "Czas zależy od organizacji spotkania i tematu, z którym przychodzisz. Sama praca obejmuje rozmowę wstępną, wyciszenie, prowadzenie przez doświadczenie i końcową integrację. Nie chodzi o pośpiech, lecz o bezpieczne tempo i jasny powrót do codzienności."
+        "Pełna sesja regresji Past-Life trwa zwykle 2–2,5 godziny. Obejmuje rozmowę wstępną, wyciszenie, prowadzenie przez doświadczenie, spokojny powrót i pierwszą integrację. Dokładny czas zależy od tematu oraz przebiegu spotkania i jest potwierdzany przed terminem. Po sesji warto zostawić sobie spokojniejszą część dnia."
     },
     {
       question: "Czy podczas sesji traci się kontrolę?",
@@ -90,7 +90,7 @@ export const pageFaqs: Record<string, FaqItem[]> = {
     {
       question: "Kim jest Maciej Maślanka w kontekście regresji?",
       answer:
-        "Maciej Maślanka pracuje z regresją duchową, regresją poprzednich wcieleń oraz LBL. Ukończył szkolenia z regresji i hipnozy regresyjnej, studiuje psychologię w Warszawie i rozwija się dalej w obszarze pracy z doświadczeniem wewnętrznym, symbolami i integracją psychologiczno-duchową."
+        "Maciej Maślanka pracuje z regresją duchową, regresją poprzednich wcieleń oraz LBL. Praktykuje od 2023 roku i według aktualnych materiałów Instytutu przeprowadził ponad 100 sesji. Ukończył szkolenia z regresji i hipnozy regresyjnej, studiuje psychologię w Warszawie i rozwija warsztat integracji psychologiczno-duchowej."
     },
     {
       question: "Czy sesje są opisywane jako terapia kliniczna?",
@@ -141,7 +141,7 @@ export const pageFaqs: Record<string, FaqItem[]> = {
     {
       question: "Jak rozpocząć kontakt w sprawie sesji regresji poprzednich wcieleń?",
       answer:
-        "Kontakt i wstępna konsultacja są dostępne na tej stronie. Możesz wysłać wiadomość, zadzwonić, napisać na WhatsApp albo użyć formularza kontaktowego, żeby zapytać o przebieg sesji i dostępność."
+        "Kontakt i bezpłatna rozmowa wstępna do 15 minut są dostępne na tej stronie. Możesz wysłać formularz, zadzwonić, napisać na WhatsApp albo email. Wystarczy jedno zdanie o temacie, który wraca. Otrzymasz informację o dopasowaniu, dostępności, przewidywanym czasie i pełnej cenie przed rezerwacją terminu."
     },
     {
       question: "Czy przed zapisem muszę wiedzieć, jaki temat wybrać?",

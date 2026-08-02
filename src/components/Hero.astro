@@ -49,15 +49,15 @@ const { title, subtitle, image = "/assets/hero-gateway.webp" } = Astro.props;
       <dl class="mt-6 hidden max-w-3xl gap-3 border-y border-gold-fill/25 py-4 text-sm text-graphite/74 md:grid md:grid-cols-3">
         <div>
           <dt class="font-semibold uppercase tracking-[0.18em] text-gold">Forma</dt>
-          <dd class="mt-2 leading-6">online, telefon, WhatsApp lub formularz</dd>
+          <dd class="mt-2 leading-6">{siteData.offer.location}</dd>
         </div>
         <div>
-          <dt class="font-semibold uppercase tracking-[0.18em] text-gold">Sesje</dt>
-          <dd class="mt-2 leading-6">PLR, regresja poprzednich wcieleń i LBL</dd>
+          <dt class="font-semibold uppercase tracking-[0.18em] text-gold">Past-Life / PLR</dt>
+          <dd class="mt-2 leading-6">{siteData.offer.pastLifeDuration} · od {siteData.offer.pastLifePriceFrom} zł</dd>
         </div>
         <div>
-          <dt class="font-semibold uppercase tracking-[0.18em] text-gold">Kontakt</dt>
-          <dd class="mt-2 leading-6">{siteData.contact.phone}</dd>
+          <dt class="font-semibold uppercase tracking-[0.18em] text-gold">Pierwsza rozmowa</dt>
+          <dd class="mt-2 leading-6">{siteData.offer.consultationDuration} · {siteData.offer.consultationPrice}</dd>
         </div>
       </dl>
     </div>

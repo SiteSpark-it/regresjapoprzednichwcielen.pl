@@ -60,13 +60,13 @@ export const personSchema = {
   "@id": `${siteData.url}/o-macieju/#person`,
   name: siteData.practitioner,
   url: `${siteData.url}/o-macieju/`,
-  sameAs: [siteData.organizationUrl],
+  sameAs: [siteData.organizationUrl, `${siteData.organizationUrl}/about.html`],
   jobTitle: "Praktyk regresji duchowej",
   worksFor: {
     "@id": `${siteData.organizationUrl}/#organization`
   },
   description:
-    "Praktyk regresji duchowej, studiujący psychologię w Warszawie, pracujący z regresją poprzednich wcieleń, LBL i integracją psychologiczno-duchową."
+    "Praktyk regresji duchowej pracujący od 2023 roku z regresją poprzednich wcieleń i LBL. Ukończył szkolenia z regresji i hipnozy regresyjnej oraz studiuje psychologię w Warszawie."
 };
 
 export const serviceSchema = {
@@ -77,9 +77,22 @@ export const serviceSchema = {
   url: siteData.url,
   description:
     "Regresja poprzednich wcieleń jako spokojna praca z obrazami, emocjami, symbolami i historiami duszy. Kontakt i konsultacja są dostępne na tej stronie.",
-  areaServed: {
-    "@type": "Country",
-    name: "Polska"
+  areaServed: [
+    {
+      "@type": "Country",
+      name: "Polska"
+    },
+    {
+      "@type": "City",
+      name: "Rzeszów"
+    }
+  ],
+  offers: {
+    "@type": "Offer",
+    price: String(siteData.offer.pastLifePriceFrom),
+    priceCurrency: "PLN",
+    url: siteData.offer.priceListUrl,
+    description: `Regresja Past-Life od ${siteData.offer.pastLifePriceFrom} zł, ${siteData.offer.pastLifeDuration} Pełny zakres i cena są potwierdzane przed ustaleniem terminu.`
   },
   provider: {
     "@type": "Person",
@@ -103,6 +116,19 @@ export const serviceSchema = {
       serviceLocation: {
         "@type": "VirtualLocation",
         url: new URL(siteData.cta.url, siteData.url).toString()
+      }
+    },
+    {
+      "@type": "ServiceChannel",
+      serviceUrl: new URL(siteData.cta.url, siteData.url).toString(),
+      serviceLocation: {
+        "@type": "Place",
+        name: "Gabinet w Rzeszowie",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Rzeszów",
+          addressCountry: "PL"
+        }
       }
     }
   ]
