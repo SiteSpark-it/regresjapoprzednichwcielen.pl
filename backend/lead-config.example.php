@@ -4,7 +4,9 @@ return [
     'hub_endpoint' => 'https://instytutregresji.pl/backend/analytics.php',
     'ingest_key_id' => 'regresjapoprzednichwcielen.pl',
 
-    // Ustaw tę samą wartość w config.php na instytutregresji.pl:
+    // Skopiuj ten plik poza public_html jako:
+    // ~/.private-analytics/regresjapoprzednichwcielen.php
+    // i ustaw tę samą wartość w config.php na instytutregresji.pl:
     // 'analytics' => [
     //   'ingest_keys' => [
     //     'regresjapoprzednichwcielen.pl' => 'TEN_SAM_DLUGI_LOSOWY_SEKRET',
