@@ -107,9 +107,10 @@ if (!$result['ok']) {
 respond(['ok' => true], 202);
 
 function lead_config(): array {
+    $private = dirname(__DIR__, 2) . '/.private-analytics/regresjapoprzednichwcielen.php';
     $local = __DIR__ . '/lead-config.php';
     $example = __DIR__ . '/lead-config.example.php';
-    $path = is_file($local) ? $local : $example;
+    $path = is_file($private) ? $private : (is_file($local) ? $local : $example);
     $config = is_file($path) ? require $path : [];
     return is_array($config) ? $config : [];
 }

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 header('Content-Type: application/json; charset=utf-8');
 
-const RPPW_SETUP_TOKEN_HASH = 'd04b4a2aad129b8eb08418a6d8184c63e0fc6a885cc22de672d5010cebbbe13a';
+const RPPW_SETUP_TOKEN_HASH = '421ad15df74377e11186f9ee4cce3ea7dff51adb0c6effd20d167b85d2eebbe6';
 const RPPW_SITE = 'regresjapoprzednichwcielen.pl';
 
 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
@@ -56,13 +56,21 @@ $php = "<?php\n";
 $php .= "declare(strict_types=1);\n\n";
 $php .= 'return ' . var_export($config, true) . ";\n";
 
-$configPath = __DIR__ . '/lead-config.php';
+$privateDir = dirname(__DIR__, 2) . '/.private-analytics';
+if (!is_dir($privateDir) && !@mkdir($privateDir, 0700, true) && !is_dir($privateDir)) {
+    http_response_code(500);
+    echo json_encode(['ok' => false, 'error' => 'private_dir_failed']);
+    exit;
+}
+
+$configPath = $privateDir . '/regresjapoprzednichwcielen.php';
 if (@file_put_contents($configPath, $php, LOCK_EX) === false) {
     http_response_code(500);
     echo json_encode(['ok' => false, 'error' => 'write_failed']);
     exit;
 }
 
+@chmod($privateDir, 0700);
 @chmod($configPath, 0600);
 $selfDeleted = @unlink(__FILE__);
 
