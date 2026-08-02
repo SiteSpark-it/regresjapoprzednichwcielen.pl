@@ -28,7 +28,13 @@ export const publisherSchema = {
   "@id": `${siteData.url}/#publisher`,
   name: siteData.name,
   url: siteData.url,
-  email: siteData.contact.email
+  email: siteData.contact.email,
+  logo: {
+    "@type": "ImageObject",
+    url: `${siteData.url}/assets/logo-512.png`,
+    width: 512,
+    height: 512
+  }
 };
 
 export const organizationSchema = {
@@ -160,6 +166,12 @@ export function articleSchema({
       "@type": "Organization",
       name: siteData.author,
       url: `${siteData.url}/o-serwisie/`
+    },
+    image: {
+      "@type": "ImageObject",
+      url: new URL(siteData.ogImage, siteData.url).toString(),
+      width: 1200,
+      height: 686
     },
     publisher: {
       "@id": `${siteData.url}/#publisher`

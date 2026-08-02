@@ -7,8 +7,8 @@ import FAQ from "@/components/FAQ.astro";
 import Hero from "@/components/Hero.astro";
 import ServiceCard from "@/components/ServiceCard.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { faqItems, snippetAnswers } from "@/content/faqItems";
-import { faqSchema, organizationSchema, personSchema, serviceSchema } from "@/content/schema";
+import { homepageFaqItems, snippetAnswers } from "@/content/faqItems";
+import { createFaqSchema, organizationSchema, personSchema, serviceSchema } from "@/content/schema";
 import { prioritySitelinks, siteData } from "@/content/siteData";
 
 const title = "Regresja poprzednich wcieleń — sesja PLR online i Rzeszów";
@@ -25,7 +25,7 @@ const sessionSteps = [
 ];
 ---
 
-<BaseLayout title={title} description={description} schema={[organizationSchema, personSchema, serviceSchema, faqSchema]}>
+<BaseLayout title={title} description={description} schema={[organizationSchema, personSchema, serviceSchema, createFaqSchema(homepageFaqItems)]}>
   <main>
     <Hero
       title="Regresja poprzednich wcieleń — podróż do historii duszy"
@@ -299,7 +299,7 @@ const sessionSteps = [
               PLR koncentruje się głównie na poprzednim wcieleniu: historii, emocjach, relacjach i scenach, które mogą mieć znaczenie dla obecnego życia.
             </p>
             <p>
-              <a class="text-gold underline underline-offset-4" href="/brama-dusz-lbl/">Regresja LBL</a> idzie szerzej. Po pracy z poprzednim wcieleniem może prowadzić do doświadczenia przejścia, przestrzeni między wcieleniami, relacji duszy, wyborów i głębszego sensu aktualnych tematów. To dobry kierunek, gdy nie chodzi tylko o jedną historię, ale o większy kontekst.
+              <a class="text-gold underline underline-offset-4" href="/regresja-lbl/">Regresja LBL</a> idzie szerzej. Po pracy z poprzednim wcieleniem może prowadzić do doświadczenia przejścia, przestrzeni między wcieleniami, relacji duszy, wyborów i głębszego sensu aktualnych tematów. To dobry kierunek, gdy nie chodzi tylko o jedną historię, ale o większy kontekst.
             </p>
             <p>
               W Instytucie Regresji możesz zapytać zarówno o PLR, jak i o LBL. Nie musisz samodzielnie wybierać formy przed kontaktem. Wystarczy opisać temat, a w rozmowie można dobrać właściwy rodzaj sesji.
@@ -354,7 +354,7 @@ const sessionSteps = [
             <ArticleCard title="Hipnoza a poprzednie wcielenia" text="Co dzieje się podczas skupienia, ile zachowujesz kontroli i dlaczego obrazy wymagają ostrożnej interpretacji." href="/baza-wiedzy/hipnoza-poprzednie-wcielenia-czym-jest/" />
             <ArticleCard title="Czy regresja jest bezpieczna?" text="Granice, sytuacje wymagające ostrożności i pytania, które warto zadać przed sesją." href="/baza-wiedzy/czy-regresja-poprzednich-wcielen-jest-bezpieczna/" />
             <ArticleCard title="Symbol czy wspomnienie w sesji PLR?" text="Co zrobić, gdy doświadczenie jest obrazem, odczuciem albo niejednoznacznym znakiem." href="/baza-wiedzy/symbol-czy-wspomnienie-w-sesji-plr/" />
-            <ArticleCard title="Regresja LBL" text="Czym różni się praca między wcieleniami od klasycznej regresji poprzedniego życia." href="/brama-dusz-lbl/" />
+            <ArticleCard title="Regresja LBL" text="Czym różni się praca między wcieleniami od klasycznej regresji poprzedniego życia." href="/regresja-lbl/" />
             <ArticleCard title="Regresja między wcieleniami" text="Czym jest praca z przestrzenią między wcieleniami i jak odróżnić ją od PLR." href="/regresja-miedzy-wcieleniami/" />
             <ArticleCard title="Past life regression po polsku" text="Polski kontekst pojęcia PLR i spokojne tłumaczenie najważniejszych terminów." href="/past-life-regression-po-polsku/" />
           </div>
@@ -381,7 +381,13 @@ const sessionSteps = [
       </div>
     </section>
 
-    <FAQ items={faqItems} />
+    <FAQ
+      items={homepageFaqItems}
+      title="Pytania przed pierwszą sesją"
+      intro="Odpowiedzi na wątpliwości, które najczęściej pojawiają się tuż przed kontaktem. Pełna lista pytań znajduje się na osobnej stronie FAQ."
+      moreHref="/faq/"
+      moreLabel="Zobacz wszystkie pytania i odpowiedzi"
+    />
     <CTASection title="Możesz zacząć od zwykłego pytania" text="Napisz przez formularz, email lub WhatsApp albo zadzwoń. Najpierw można spokojnie wyjaśnić wątpliwości, a dopiero później zdecydować o sesji." />
   </main>
 </BaseLayout>

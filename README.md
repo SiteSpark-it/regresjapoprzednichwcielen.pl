@@ -29,7 +29,7 @@ npm run preview
 
 1. Uruchom `npm install`, a następnie `npm run build`.
 2. Prześlij zawartość folderu `dist` do katalogu domeny, zwykle `public_html`.
-3. Upewnij się, że pliki `robots.txt`, `sitemap.xml`, `favicon.svg` oraz katalog `backend/` są dostępne w głównym katalogu strony.
+3. Upewnij się, że pliki `.htaccess`, `robots.txt`, `sitemap.xml`, `favicon.svg` oraz katalog `backend/` są dostępne w głównym katalogu strony.
 4. Po wdrożeniu sprawdź stronę pod adresem `https://regresjapoprzednichwcielen.pl`.
 
 ## Analityka i formularze
@@ -68,6 +68,26 @@ https://instytutregresji.pl/backend/analytics.php?action=exclude-self
 ```
 
 Endpoint huba zapisze hash IP do listy wykluczeń. Pełny adres IP nie jest zapisywany w raportach analitycznych.
+
+## Google Search Console i indeksacja
+
+1. Dodaj domenę jako usługę typu `Domena` w Google Search Console i potwierdź własność rekordem TXT w DNS.
+2. Wyślij mapę `https://regresjapoprzednichwcielen.pl/sitemap.xml` i sprawdź, czy ma status `Sukces`.
+3. W Inspekcji adresu URL wykonaj test wersji opublikowanej dla strony głównej oraz najważniejszych podstron, a następnie poproś o indeksację.
+4. Sprawdź raporty `Indeksowanie stron`, `Ręczne działania` i `Problemy dotyczące bezpieczeństwa`.
+5. Nie włączaj blokowania całych krajów, w szczególności USA. Googlebot często pobiera strony z adresów IP rozpoznawanych jako amerykańskie.
+
+Adresy priorytetowe do inspekcji po wdrożeniu:
+
+```text
+https://regresjapoprzednichwcielen.pl/
+https://regresjapoprzednichwcielen.pl/czym-jest-regresja-poprzednich-wcielen/
+https://regresjapoprzednichwcielen.pl/regresja-do-poprzedniego-zycia/
+https://regresjapoprzednichwcielen.pl/regresja-lbl/
+https://regresjapoprzednichwcielen.pl/baza-wiedzy/
+https://regresjapoprzednichwcielen.pl/faq/
+https://regresjapoprzednichwcielen.pl/kontakt/
+```
 
 ## Edycja treści
 

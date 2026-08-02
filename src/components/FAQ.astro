@@ -8,12 +8,16 @@ interface Props {
   items: FaqItem[];
   title?: string;
   intro?: string;
+  moreHref?: string;
+  moreLabel?: string;
 }
 
 const {
   items,
   title = "Pytania związane z tym tematem",
-  intro = "Krótkie, konkretne odpowiedzi pomagające przygotować się do sesji i świadomie ocenić tę formę pracy."
+  intro = "Krótkie, konkretne odpowiedzi pomagające przygotować się do sesji i świadomie ocenić tę formę pracy.",
+  moreHref,
+  moreLabel = "Zobacz wszystkie pytania i odpowiedzi"
 } = Astro.props;
 ---
 
@@ -41,6 +45,13 @@ const {
         ))
       }
     </div>
+    {moreHref && (
+      <div class="lg:col-start-2">
+        <a class="btn-secondary mt-6" href={moreHref} data-track="faq-more">
+          {moreLabel}
+        </a>
+      </div>
+    )}
     </div>
   </div>
 </section>

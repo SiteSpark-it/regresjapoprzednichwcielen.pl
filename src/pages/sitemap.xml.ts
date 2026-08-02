@@ -2,13 +2,13 @@ import type { APIRoute } from "astro";
 import { knowledgeArticles } from "@/content/articles";
 import { siteData } from "@/content/siteData";
 
-const updatedAt = "2026-07-10";
+const updatedAt = "2026-08-02";
 const corePages = [
   "",
   "czym-jest-regresja-poprzednich-wcielen/",
   "regresja-do-poprzedniego-zycia/",
   "past-life-regression-po-polsku/",
-  "brama-dusz-lbl/",
+  "regresja-lbl/",
   "regresja-miedzy-wcieleniami/",
   "o-macieju/",
   "o-serwisie/",

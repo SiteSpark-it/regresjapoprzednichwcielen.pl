@@ -106,6 +106,10 @@ export const faqItems = [
   }
 ];
 
+const homepageFaqIndexes = new Set([5, 6, 8, 9, 13, 16, 17, 18]);
+
+export const homepageFaqItems = faqItems.filter((_, index) => homepageFaqIndexes.has(index));
+
 export const snippetAnswers = [
   {
     question: "Czym jest regresja poprzednich wcieleń?",
