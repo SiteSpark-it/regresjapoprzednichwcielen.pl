@@ -47,7 +47,7 @@ export const faqItems = [
   {
     question: "Ile trwa sesja regresji poprzednich wcieleń?",
     answer:
-      "Na pełną sesję regresji Past-Life zwykle rezerwuje się 2–2,5 godziny. Ten czas obejmuje rozmowę wstępną, spokojne wejście w relaks, właściwą pracę, powrót i pierwsze omówienie doświadczenia. Dokładny blok zależy od tematu i jest potwierdzany przed terminem, dlatego po spotkaniu warto nie planować intensywnych obowiązków."
+      "Na pełną sesję regresji Past-Life zwykle rezerwuje się 2,5–3,5 godziny. Ten czas obejmuje spokojne wejście w relaks, właściwą pracę, powrót i pierwsze omówienie doświadczenia. Na rozmowę przygotowawczą przed sesją dolicz 15–45 minut. Dokładny blok zależy od tematu i jest potwierdzany przed terminem, dlatego po spotkaniu warto nie planować intensywnych obowiązków."
   },
   {
     question: "Jak przygotować się do sesji?",
@@ -62,7 +62,7 @@ export const faqItems = [
   {
     question: "Ile kosztuje regresja poprzednich wcieleń?",
     answer:
-      "Sesja regresji Past-Life kosztuje obecnie od 888 zł i zwykle trwa 2–2,5 godziny. Rozmowa wstępna do 15 minut jest bezpłatna. Po krótkim opisie tematu otrzymasz potwierdzenie zakresu, czasu i pełnej ceny przed rezerwacją. Wiadomość przez formularz, email, telefon lub WhatsApp nie zobowiązuje do umówienia sesji."
+      "Sesja regresji Past-Life kosztuje obecnie od 1100 zł i zwykle trwa 2,5–3,5 godziny. Rozmowa wstępna do 15 minut jest bezpłatna. Po krótkim opisie tematu otrzymasz potwierdzenie zakresu, czasu i pełnej ceny przed rezerwacją. Wiadomość przez formularz, email, telefon lub WhatsApp nie zobowiązuje do umówienia sesji."
   },
   {
     question: "Czy regresja poprzednich wcieleń jest bezpieczna?",
@@ -144,7 +144,7 @@ export const snippetAnswers = [
   {
     question: "Ile kosztuje sesja regresji poprzednich wcieleń?",
     answer:
-      "Regresja Past-Life kosztuje od 888 zł, a pełna sesja trwa zwykle 2–2,5 godziny. Przed rezerwacją możesz skorzystać z bezpłatnej rozmowy wstępnej do 15 minut. Po opisaniu tematu otrzymasz potwierdzenie odpowiedniego zakresu, zarezerwowanego czasu i pełnej ceny. Samo wysłanie formularza nie oznacza rezerwacji."
+      "Regresja Past-Life kosztuje od 1100 zł, a pełna sesja trwa zwykle 2,5–3,5 godziny. Przed rezerwacją możesz skorzystać z bezpłatnej rozmowy wstępnej do 15 minut. Po opisaniu tematu otrzymasz potwierdzenie odpowiedniego zakresu, zarezerwowanego czasu i pełnej ceny. Samo wysłanie formularza nie oznacza rezerwacji."
   },
   {
     question: "Jak przygotować się do sesji regresji?",

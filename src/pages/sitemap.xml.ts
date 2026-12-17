@@ -15,7 +15,7 @@ const corePages = [
   "baza-wiedzy/",
   "faq/",
   "kontakt/"
-].map((path) => ({ url: `${siteData.url}/${path}`, updatedAt }));
+].map((path) => ({ url: `${siteData.url}/${path}`, updatedAt: ["czym-jest-regresja-poprzednich-wcielen/","faq/","","kontakt/","o-macieju/","past-life-regression-po-polsku/","regresja-do-poprzedniego-zycia/","regresja-lbl/","regresja-miedzy-wcieleniami/"].includes(path) ? "2026-12-17" : updatedAt }));
 
 const articlePages = knowledgeArticles.map((article) => ({
   url: `${siteData.url}/baza-wiedzy/${article.slug}/`,

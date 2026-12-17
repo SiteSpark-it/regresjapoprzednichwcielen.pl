@@ -89,7 +89,7 @@ export const serviceSchema = {
   ],
   offers: {
     "@type": "Offer",
-    price: String(siteData.offer.pastLifePriceFrom),
+    priceSpecification: { "@type": "PriceSpecification", minPrice: siteData.offer.pastLifePriceFrom, priceCurrency: "PLN" },
     priceCurrency: "PLN",
     url: siteData.offer.priceListUrl,
     description: `Regresja Past-Life od ${siteData.offer.pastLifePriceFrom} zł, ${siteData.offer.pastLifeDuration} Pełny zakres i cena są potwierdzane przed ustaleniem terminu.`

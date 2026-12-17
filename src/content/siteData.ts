@@ -23,8 +23,8 @@ export const siteData = {
   offer: {
     consultationDuration: "do 15 min",
     consultationPrice: "bezpłatnie",
-    pastLifeDuration: "zwykle 2–2,5 godz.",
-    pastLifePriceFrom: 888,
+    pastLifeDuration: "zwykle 2,5–3,5 godz.",
+    pastLifePriceFrom: 1100,
     location: "online lub w Rzeszowie",
     priceListUrl: "https://instytutregresji.pl/cennik.html"
   },

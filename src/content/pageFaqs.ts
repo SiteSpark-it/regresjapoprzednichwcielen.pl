@@ -22,7 +22,7 @@ export const pageFaqs: Record<string, FaqItem[]> = {
     {
       question: "Ile trwa sesja regresji do poprzedniego życia?",
       answer:
-        "Pełna sesja regresji Past-Life trwa zwykle 2–2,5 godziny. Obejmuje rozmowę wstępną, wyciszenie, prowadzenie przez doświadczenie, spokojny powrót i pierwszą integrację. Dokładny czas zależy od tematu oraz przebiegu spotkania i jest potwierdzany przed terminem. Po sesji warto zostawić sobie spokojniejszą część dnia."
+        "Pełna sesja regresji Past-Life trwa zwykle 2,5–3,5 godziny. Obejmuje wyciszenie, prowadzenie przez doświadczenie, spokojny powrót i pierwszą integrację. Rozmowa przygotowawcza przed sesją trwa dodatkowe 15–45 minut. Dokładny czas zależy od tematu oraz przebiegu spotkania i jest potwierdzany przed terminem. Po sesji warto zostawić sobie spokojniejszą część dnia."
     },
     {
       question: "Czy podczas sesji traci się kontrolę?",
