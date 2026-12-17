@@ -1,3 +1,4 @@
+window.IRLinks?.onConsent(function startOptionalStats() {
 /**
  * Lekka analityka hubowa dla domen satelitarnych Instytutu Regresji.
  * Nie zapisuje pełnego IP po stronie tej strony; geolokalizacja i wykluczenia
@@ -140,6 +141,7 @@
   }
 
   function send(data) {
+    if (!window.IRLinks?.allowed()) return;
     try {
       var body = JSON.stringify(base(data));
       var targetOrigin = new URL(ENDPOINT, location.href).origin;
@@ -255,3 +257,4 @@
     { capture: true, passive: true }
   );
 })();
+});
