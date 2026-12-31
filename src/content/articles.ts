@@ -264,7 +264,7 @@ export const knowledgeArticles: KnowledgeArticle[] = [
       "Sesja ma zwiększać sprawczość, a nie zależność."
     ],
     publishedAt: "2026-07-08",
-    updatedAt: "2026-07-10",
+    updatedAt: "2026-12-31",
     sections: [
       {
         heading: "Co ludzie zwykle nazywają relacją karmiczną",
@@ -299,6 +299,14 @@ export const knowledgeArticles: KnowledgeArticle[] = [
         paragraphs: [
           "Po sesji wybierz jeden konkretny wniosek: postawienie granicy, spokojną rozmowę, zakończenie powtarzalnej roli albo zauważenie własnej odpowiedzialności. Nie musisz przekonywać drugiej osoby do duchowej interpretacji, żeby zmienić sposób uczestniczenia w relacji.",
           "Najbardziej dojrzała integracja bywa zwyczajna. Mniej wyjaśniania karmą, więcej jasnych decyzji podejmowanych tu i teraz."
+        ]
+      },
+      {
+        heading: "Czy poczucie dawnej więzi zobowiązuje do kolejnego spotkania?",
+        paragraphs: [
+          "Wyobraź sobie, że po kilku miesiącach ciszy dostajesz wiadomość od dawnego partnera. Przypomina Ci się scena z sesji, w której obiecujesz komuś, że zawsze będziesz czekać. W pierwszej chwili masz ochotę odpisać „tak”, choć wcześniej prosiłaś o przerwę w kontakcie.",
+          "Spróbuj na chwilę odłożyć tę scenę i zapytać siebie, jak druga osoba reagowała na Twoją odmowę. Czy szanowała prośbę o czas? Czy po rozmowach było miejsce na Twoje potrzeby? Odpowiedzi możesz oprzeć na konkretnych zdarzeniach, nawet jeśli duchowe znaczenie więzi pozostaje dla Ciebie ważne.",
+          "Jeśli potrzebujesz czasu, wystarczy krótkie zdanie. „Przeczytałam wiadomość. Na razie nie chcę się spotykać. Sama się odezwę, jeśli to się zmieni”. Obietnica z obrazu podczas sesji nie wiąże Cię dziś i nie wymaga uzasadniania własnych granic."
         ]
       }
     ],
@@ -339,7 +347,7 @@ export const knowledgeArticles: KnowledgeArticle[] = [
       "Przy przeciążeniu skorzystaj z odpowiedniego wsparcia specjalistycznego."
     ],
     publishedAt: "2026-07-08",
-    updatedAt: "2026-07-10",
+    updatedAt: "2026-12-31",
     sections: [
       {
         heading: "Nie wszystko trzeba rozumieć od razu",
@@ -374,6 +382,14 @@ export const knowledgeArticles: KnowledgeArticle[] = [
         paragraphs: [
           "Krótki kontakt po sesji może być pomocny, jeśli pojawia się pytanie dotyczące przebiegu albo trudność w uporządkowaniu wrażeń. Nie każda emocja wymaga kolejnej regresji. Czasem potrzebna jest rozmowa integracyjna, a czasem po prostu więcej czasu.",
           "Jeżeli doświadczenie uruchomiło silne objawy, kryzys lub długotrwałe przeciążenie, skorzystaj z właściwej pomocy specjalistycznej. Sesja regresji nie jest zastępstwem dla opieki medycznej ani psychoterapii klinicznej."
+        ]
+      },
+      {
+        heading: "Jak może wyglądać jedna strona w dzienniku po sesji?",
+        paragraphs: [
+          "Na górze kartki wpisz datę. Poniżej zostaw miejsce na trzy krótkie akapity. Pierwszy możesz zatytułować „Co się pojawiło”. Przykładowy zapis brzmi „Stoję na peronie z walizką. Słyszę gwizdek i czuję ucisk w dłoniach”. Jeśli nie było obrazu, możesz zanotować samo odczucie.",
+          "W drugim akapicie zapisz swoje skojarzenie wraz z chwilą, w której się pojawiło. „Dopiero w drodze do domu pomyślałem o przeprowadzce. Podczas sesji nie wiedziałem, dokąd jadę”. Taka drobna uwaga pomaga później odtworzyć kolejność myśli.",
+          "Do trzeciego akapitu wróć po kilku dniach. Zapisz, czy coś z tej sceny przydało Ci się w zwykłej sytuacji. „Przed rozmową o zmianie pracy wypisałem pytania o dojazdy i czas dla rodziny”. Jeśli nic się nie zmieniło, zostaw to miejsce puste."
         ]
       }
     ],
@@ -414,7 +430,7 @@ export const knowledgeArticles: KnowledgeArticle[] = [
       "Po sesji zostaw sobie czas na zapisanie wrażeń."
     ],
     publishedAt: "2026-07-08",
-    updatedAt: "2026-07-10",
+    updatedAt: "2026-12-31",
     sections: [
       {
         heading: "Warunki są częścią sesji",
@@ -449,6 +465,14 @@ export const knowledgeArticles: KnowledgeArticle[] = [
         paragraphs: [
           "Na godzinę przed sesją sprawdź internet, dźwięk i zasilanie. Przygotuj wodę, chusteczki, koc oraz notatnik. Zamknij powiadomienia i ustaw urządzenie stabilnie. Ustal też numer telefonu, pod który prowadzący może zadzwonić w razie przerwy technicznej.",
           "Po zakończeniu nie przechodź od razu do wideokonferencji służbowej ani intensywnej jazdy. Kilkanaście spokojnych minut pozwala wrócić do pełnej orientacji i zapisać najważniejsze elementy doświadczenia."
+        ]
+      },
+      {
+        heading: "Co ustalić na wypadek przerwania połączenia?",
+        paragraphs: [
+          "Zrób krótką próbę z miejsca, w którym spędzisz sesję. Oprzyj głowę, odwróć ją w bok i powiedz cicho kilka zdań. Mikrofon w słuchawkach może wtedy ocierać się o poduszkę. Poproś rozmówcę, żeby powtórzył ostatnie zdanie. To prosty test, czy słychać Cię także wtedy, gdy mówisz ciszej niż zwykle.",
+          "Przed rozpoczęciem ustalcie, kto ponownie nawiązuje kontakt i jakim kanałem. Możecie umówić się, że po utracie dźwięku przerywacie ćwiczenie, otwierasz oczy i wracasz uwagą do pokoju, a prowadzący dzwoni na wcześniej uzgodniony numer. Jeśli korzystasz z trybu wyciszenia, sprawdź, czy takie połączenie do Ciebie dotrze.",
+          "Osobno omówcie brak prywatności. Gdy ktoś wejdzie do pokoju, wystarczy umówione słowo „przerwa”. Dalsza rozmowa może poczekać do chwili, gdy znowu zdecydujesz, że masz odpowiednie warunki."
         ]
       }
     ],
@@ -729,7 +753,7 @@ export const knowledgeArticles: KnowledgeArticle[] = [
       "Sesja ma badać znaczenie doświadczenia, nie wymuszać potwierdzenie."
     ],
     publishedAt: "2026-07-10",
-    updatedAt: "2026-07-10",
+    updatedAt: "2026-12-31",
     sections: [
       {
         heading: "Co ludzie opisują jako déjà vu",
@@ -764,6 +788,14 @@ export const knowledgeArticles: KnowledgeArticle[] = [
         paragraphs: [
           "Jeżeli doświadczenie było krótkie, neutralne i nie wraca, możesz potraktować je po prostu jako ciekawostkę. Nie każde niezwykłe wrażenie wymaga duchowego wyjaśnienia ani sesji.",
           "Kontakt ma sens, gdy temat naprawdę zajmuje miejsce w Twoim życiu i chcesz przyjrzeć mu się spokojnie. Konsultacja pozwala ocenić, czy regresja będzie właściwym narzędziem, czy wystarczy rozmowa i obserwacja."
+        ]
+      },
+      {
+        heading: "Znajoma klatka schodowa w obcym mieście",
+        paragraphs: [
+          "Wchodzisz do kamienicy po raz pierwszy. Na półpiętrze ogarnia Cię pewność, że za zakrętem jest zielone okno. Po chwili widzisz okno z zieloną ramą. Co właściwie było znajome? Spróbuj wrócić do momentu sprzed zakrętu. Czy pamiętasz konkretny kolor, czy tylko wrażenie, że wiesz, co będzie dalej?",
+          "Warto oddzielić to, co dało się opisać wcześniej, od tego, co zauważasz po obejrzeniu miejsca. Jeśli kolejność Ci umyka, uczciwy zapis może brzmieć „Poczułam znajomość na schodach. Nie pamiętam, kiedy pomyślałam o kolorze”. Nie musisz uzupełniać tej luki.",
+          "Możesz też zapytać, co dokładnie Cię zatrzymało. Zapach pasty do podłóg, echo kroków lub układ światła mogą przywołać inne miejsca. Nawet jeśli żadne skojarzenie się nie pojawi, samo poczucie znajomości nie potwierdza wcześniejszego pobytu w tym budynku."
         ]
       }
     ],
@@ -809,7 +841,7 @@ export const knowledgeArticles: KnowledgeArticle[] = [
       "Zostaw sobie spokojny czas po zakończeniu."
     ],
     publishedAt: "2026-07-10",
-    updatedAt: "2026-07-10",
+    updatedAt: "2026-12-31",
     sections: [
       {
         heading: "Przed spotkaniem",
@@ -844,6 +876,14 @@ export const knowledgeArticles: KnowledgeArticle[] = [
         paragraphs: [
           "Końcowy etap przywraca uwagę do ciała, pomieszczenia i bieżącego czasu. Dopiero po pełnym powrocie omawiacie doświadczenie. Możesz zapisać najważniejsze obrazy i pytania, które pozostały otwarte.",
           "Po sesji dobrze mieć co najmniej kilkanaście spokojnych minut. Nie oceniaj spotkania wyłącznie na podstawie ilości scen. Czasem znaczenie pojawia się później, gdy emocje opadną."
+        ]
+      },
+      {
+        heading: "Co powiedzieć, gdy prowadzący pyta o obraz, a Ty nic nie widzisz?",
+        paragraphs: [
+          "Załóżmy, że po kilku minutach słyszysz pytanie „Co teraz zauważasz?”. Masz zamknięte oczy, widzisz jedynie ciemność i zastanawiasz się, czy wypada o tym powiedzieć. Możesz odpowiedzieć dokładnie tak, jak jest. „Nie mam obrazu. Słyszę samochody za oknem i myślę o tym, czy dobrze wykonuję zadanie”.",
+          "Prowadzący może zaproponować chwilę ciszy, zapytać, czy wolisz otworzyć oczy, albo wrócić do rozmowy o tym, z czym przychodzisz. Jeśli pytanie zawiera szczegół, którego u siebie nie rozpoznajesz, możesz go skorygować. Na pytanie „Kto stoi obok?” możesz odpowiedzieć „Nie wiem nawet, czy ktoś tam jest”.",
+          "Jeszcze przed spotkaniem warto zapytać, jak prowadzący reaguje na brak obrazów. Poproś o konkretny przykład. Dzięki temu łatwiej ocenisz, czy podczas pierwszej sesji będzie miejsce na Twoje tempo i na odmowę."
         ]
       }
     ],
